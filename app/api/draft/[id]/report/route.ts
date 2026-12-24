@@ -7,7 +7,7 @@
 import { isComplete } from '@/lib/draft/draft'
 import { draftId, errorResponse, readDraft } from '@/lib/api/draft-input'
 import { writeReport } from '@/lib/ai/draft-report'
-import { rateLimitKey } from '@/lib/kl/rate-limit'
+import { rateLimitKey } from '@arvindvivek/kl-web/rate-limit'
 
 export const runtime = 'nodejs'
 export const maxDuration = 30

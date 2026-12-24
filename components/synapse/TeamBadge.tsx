@@ -1,4 +1,4 @@
-import { cn } from "@/lib/kl/cn";
+import { cn } from "@arvindvivek/kl-web/cn";
 
 /**
  * A team shown as its three letters on a neutral tile. Synapse never shows team or league

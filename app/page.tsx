@@ -1,5 +1,5 @@
 import { ArrowRight, Binoculars, Gauge, Lightbulb, NotebookPen, Swords } from "lucide-react";
-import { Button, Card, Icon } from "@/components/kl";
+import { Button, Card, Icon } from "@arvindvivek/kl-web/look";
 import { AppShell } from "@/components/synapse/AppShell";
 import { ChampionIcon } from "@/components/synapse/ChampionIcon";
 import { projectWinRate } from "@/lib/engine/winrate";

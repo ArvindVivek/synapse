@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AppShell } from "@/components/synapse/AppShell";
 import { DraftScreen } from "@/components/synapse/DraftScreen";
-import { Button } from "@/components/kl";
+import { Button } from "@arvindvivek/kl-web/look";
 import { Plus } from "lucide-react";
 
 export const metadata: Metadata = {

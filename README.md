@@ -34,6 +34,9 @@ Draft sessions are saved in the browser (localStorage). There is no database and
 
 ## Run it
 
+Built with a private shared package, so this repo is for reading. Try the live app. On Kitchen Labs'
+own machines:
+
 ```bash
 npm install
 npm run dev            # http://localhost:3187

@@ -15,7 +15,7 @@ export const site = {
   slug: "synapse",
   /** false for private, single-owner tools: robots.ts then disallows everything. */
   isPublic: true,
-  /** Must equal --bg in kl-tokens.css (light, dark) so browser chrome never flashes. */
+  /** Must equal --bg in the kit's look.css (light, dark) so browser chrome never flashes. */
   themeColor: { light: "#F2F4F9", dark: "#0B0F1A" },
   /** Share-card colours (Satori can't read CSS variables): the app's accent and neutrals. */
   card: { bg: "#0B0F1A", ink: "#EEF1F7", ink2: "#A0A9BC", accent: "#BB84D8" },

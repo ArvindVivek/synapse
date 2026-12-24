@@ -3,7 +3,7 @@
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
-import { contrast } from "@/lib/kl/contrast";
+import { contrast } from "@arvindvivek/kl-web/contrast";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const read = (path: string) => readFileSync(`${root}${path}`, "utf8");
@@ -18,7 +18,7 @@ function block(css: string, selector: string): Record<string, string> {
   return vars;
 }
 
-const tokens = read("styles/kl-tokens.css");
+const tokens = read("node_modules/@arvindvivek/kl-web/dist/look.css");
 const theme = read("styles/theme.css");
 const light = { ...block(tokens, ":root"), ...block(theme, ":root") };
 const dark = { ...light, ...block(tokens, '[data-theme="dark"]'), ...block(theme, '[data-theme="dark"]') };

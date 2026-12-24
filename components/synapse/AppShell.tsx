@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { COPYRIGHT, ThemeToggle } from "@/components/kl";
-import { cn } from "@/lib/kl/cn";
+import { COPYRIGHT, ThemeToggle } from "@arvindvivek/kl-web/look";
+import { cn } from "@arvindvivek/kl-web/cn";
 import { RIOT_NOTICE, site } from "@/lib/site";
 
 const WIDTHS = { wide: "max-w-5xl", full: "max-w-[1480px]" } as const;

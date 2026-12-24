@@ -1,11 +1,11 @@
 import { Binoculars } from "lucide-react";
-import { EmptyState, Icon } from "@/components/kl";
+import { EmptyState, Icon } from "@arvindvivek/kl-web/look";
 import { availableChampions, isComplete, otherSide } from "@/lib/draft/draft";
 import type { Draft } from "@/lib/draft/types";
 import { predictPicks } from "@/lib/engine/predict";
 import { openRoles } from "@/lib/engine/roles";
 import { getTeam } from "@/lib/engine/teams";
-import { cn } from "@/lib/kl/cn";
+import { cn } from "@arvindvivek/kl-web/cn";
 import { ChampionIcon } from "./ChampionIcon";
 import { TeamBadge } from "./TeamBadge";
 import { ROLE_NAMES } from "./labels";

@@ -1,4 +1,4 @@
-/* Synapse's accent: "deep plum". Kit-owned tokens live in kl-tokens.css; this file is ours and
+/* Synapse's accent: "deep plum". Kit-owned tokens live in the kit's look.css; this file is ours and
    the sync script never overwrites it. Web-only palette, derived with the script in
    kitchenlabs-kit/docs/brand/palettes.md from #592673 (CIEDE2000 19.3 from Flow, the nearest app).
    White on the plum button is 10.8:1; plum text is 9.8:1 on --bg. In dark mode accent text is the

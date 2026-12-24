@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 import { ArrowRight, NotebookPen, Plus, RotateCcw, Sparkles } from "lucide-react";
-import { Badge, Button, Card, Icon } from "@/components/kl";
+import { Badge, Button, Card, Icon } from "@arvindvivek/kl-web/look";
 import type { Draft } from "@/lib/draft/types";
 import { draftFacts, GRADE_LABELS, ROLE_LABELS, type Advantage, type DraftReport } from "@/lib/engine/report";
-import { cn } from "@/lib/kl/cn";
+import { cn } from "@arvindvivek/kl-web/cn";
 import { ChampionIcon } from "./ChampionIcon";
 
 const ADVANTAGE: Record<Advantage, { label: string; tone: "success" | "neutral" | "danger" }> = {

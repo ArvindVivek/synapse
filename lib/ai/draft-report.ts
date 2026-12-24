@@ -12,9 +12,9 @@ import 'server-only'
  * The code-written report (fallbackReport) uses the same computed facts, so people always get one.
  */
 
-import { AIError, generateJSON, toAIError } from '@/lib/kl/ai'
-// lib/kl/ai.ts tries Claude first, then OpenAI; either key turns AI on.
-import { createRateLimiter } from '@/lib/kl/rate-limit'
+import { AIError, generateJSON, toAIError } from '@arvindvivek/kl-web/ai'
+// @arvindvivek/kl-web/ai tries Claude first, then OpenAI; either key turns AI on.
+import { createRateLimiter } from '@arvindvivek/kl-web/rate-limit'
 import type { Draft } from '@/lib/draft/types'
 import {
   draftFacts,

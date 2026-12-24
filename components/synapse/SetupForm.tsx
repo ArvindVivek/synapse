@@ -4,12 +4,12 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { nanoid } from "nanoid";
 import { ArrowRight, Check, EyeOff } from "lucide-react";
-import { Button, Icon } from "@/components/kl";
+import { Button, Icon } from "@arvindvivek/kl-web/look";
 import { newDraft } from "@/lib/draft/draft";
 import { useDraftStore } from "@/lib/draft/store";
 import type { DraftFormat, Side } from "@/lib/draft/types";
 import { TEAMS } from "@/lib/engine/teams";
-import { cn } from "@/lib/kl/cn";
+import { cn } from "@arvindvivek/kl-web/cn";
 import { TeamBadge } from "./TeamBadge";
 import { FORMATS, ROLE_NAMES, SIDE_STYLES } from "./labels";
 

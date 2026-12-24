@@ -13,7 +13,7 @@ Playwright. Live: https://synapse-henna-eight.vercel.app (Vercel project `synaps
 - E2E: `npm run build && npm run e2e` (production server on port 3563, TZ=UTC, browser in
   America/Los_Angeles, phone + desktop, both AI keys blanked so no test spends money).
 - AI report: Claude first (`claude-haiku-5-5`), OpenAI (`gpt-5.4-mini`) fallback, then the
-  code-written report, all through `lib/kl/ai.ts` (KL Web 1.1.6). Unit-tested with stubbed replies
+  code-written report, all through `@arvindvivek/kl-web/ai` (the shared kit). Unit-tested with stubbed replies
   from both services. Live check 2026-10-20 on production (deploy `dpl_BSFeBGsGS1rtwYFMiEzNW6d4rhnW`):
   `e2e/ai-live.spec.ts` passed in 7.1 s, log `[ai] provider: anthropic label=draft-report
   model=claude-haiku-5-5 in=1062 out=634 ms=6517`.
@@ -58,8 +58,8 @@ API over the same pure functions and are covered by `e2e/api.spec.ts`.
   scheduled. Tokens (measured 2026-09-29): system prompt 262 chars (~65 tokens), facts 464 chars
   (~120 tokens), strict schema 1,068 chars (~250 tokens), so ~450 tokens in; answer ~400 tokens,
   `max_completion_tokens` 1,600 to leave room for low-effort reasoning. Cached per finished draft.
-- Kit files (`components/kl`, `lib/kl`, `styles/kl-tokens.css`) are kit-owned: change them in
-  kitchenlabs-kit and re-sync. `styles/theme.css` and `lib/site.ts` are ours.
+- Shared parts come from `@arvindvivek/kl-web`. Never copy or edit them here; change them in
+  `kitchenlabs-kit` and run `node scripts/release-web.mjs patch` there. `styles/theme.css` and `lib/site.ts` are ours.
 - Heavy commands go through `kitchenlabs-kit/scripts/kl-slot.sh`. Deploys: push `main` with the
   author `Arvind Vivekanandan <18371231+ArvindVivek@users.noreply.github.com>`, then
   `vercel inspect <url> --wait`. Don't poll the live site.
@@ -77,6 +77,8 @@ These two are the only Vercel variables. The five dead since the Supabase instan
 
 ## Gotchas (with causes)
 
+- **Three e2e failures on 2026-12-23 (fearless twice, scrim) were a full disk**, not the app: every one ended in
+  `ENOSPC: no space left on device` while Playwright wrote its trace. Look at free space before looking for a bug.
 - **Win chance used to depend on pick order.** The old projector added picks one at a time and some
   bonuses only counted for the later champion of a pair (live: Orianna,Sejuani vs Sejuani,Orianna
   gave synergies 0.05 vs 0.09). Now computed from the final teams; pinned in `winrate.test.ts`.
@@ -90,7 +92,7 @@ These two are the only Vercel variables. The five dead since the Supabase instan
 ## Kit requests
 
 - `PageShell`: a footer-note slot (Synapse needs the Riot notice there, so it has its own `AppShell`).
-- `lib/kl/ai.ts`: map `insufficient_quota` to its own code (already queued for 1.0.2); Synapse detects
+- `@arvindvivek/kl-web/ai`: map `insufficient_quota` to its own code (already queued for 1.0.2); Synapse detects
   it from the error detail for now.
 
 ## Owner sweep (2026-10-02)

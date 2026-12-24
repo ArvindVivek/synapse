@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import { KLProviders } from "@/components/kl";
-import { fontVariables } from "@/lib/kl/fonts";
+import { KLProviders } from "@arvindvivek/kl-web/look";
+import { fontVariables } from "@arvindvivek/kl-web/look/fonts";
 import { site } from "@/lib/site";
 import "./globals.css";
 

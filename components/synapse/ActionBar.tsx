@@ -1,7 +1,7 @@
 import { Ban, Lock, Undo2 } from "lucide-react";
-import { Button } from "@/components/kl";
+import { Button } from "@arvindvivek/kl-web/look";
 import type { DraftTurn } from "@/lib/draft/types";
-import { cn } from "@/lib/kl/cn";
+import { cn } from "@arvindvivek/kl-web/cn";
 import { ChampionIcon } from "./ChampionIcon";
 
 /**

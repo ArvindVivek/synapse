@@ -1,9 +1,9 @@
 import { Ban } from "lucide-react";
-import { Icon } from "@/components/kl";
+import { Icon } from "@arvindvivek/kl-web/look";
 import { turnInfo } from "@/lib/draft/draft";
 import type { Draft, Side } from "@/lib/draft/types";
 import { assignRoles } from "@/lib/engine/roles";
-import { cn } from "@/lib/kl/cn";
+import { cn } from "@arvindvivek/kl-web/cn";
 import { ChampionIcon } from "./ChampionIcon";
 import { ROLE_NAMES, ROLE_SHORT, SIDE_NAMES, SIDE_STYLES } from "./labels";
 

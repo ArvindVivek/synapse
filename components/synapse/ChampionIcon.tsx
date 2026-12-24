@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { championImageUrl } from "@/lib/engine/champions";
-import { cn } from "@/lib/kl/cn";
+import { cn } from "@arvindvivek/kl-web/cn";
 
 /**
  * A champion's square icon from Riot's Data Dragon (bundled in /public/champions, 128px, so it

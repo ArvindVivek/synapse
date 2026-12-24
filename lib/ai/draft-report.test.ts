@@ -4,7 +4,7 @@ vi.mock('server-only', () => ({}))
 
 import { newDraft } from '@/lib/draft/draft'
 import type { Draft } from '@/lib/draft/types'
-import { CLAUDE_MODEL, OPENAI_MODEL } from '@/lib/kl/ai'
+import { CLAUDE_MODEL, OPENAI_MODEL } from '@arvindvivek/kl-web/ai'
 import { resetReportState, writeReport } from './draft-report'
 
 const done: Draft = {

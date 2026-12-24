@@ -1,9 +1,9 @@
 import { CircleCheck, CircleDashed, Hourglass, Lightbulb } from "lucide-react";
-import { Icon } from "@/components/kl";
+import { Icon } from "@arvindvivek/kl-web/look";
 import type { Draft } from "@/lib/draft/types";
 import { NEED_LABELS, teamNeeds, type Need } from "@/lib/engine/composition";
 import type { RecommendationSet } from "@/lib/engine/recommend";
-import { cn } from "@/lib/kl/cn";
+import { cn } from "@arvindvivek/kl-web/cn";
 import { ChampionIcon } from "./ChampionIcon";
 
 const CHECKS: { need: Need; label: string }[] = [

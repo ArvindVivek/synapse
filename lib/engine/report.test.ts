@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { strictSchemaProblems } from '@/lib/kl/ai'
+import { strictSchemaProblems } from '@arvindvivek/kl-web/ai'
 import { newDraft } from '@/lib/draft/draft'
 import type { Draft } from '@/lib/draft/types'
 import { draftFacts, fallbackReport, gradeFor, mergeAIReport, REPORT_SCHEMA, reportCacheKey, reportPrompt } from './report'

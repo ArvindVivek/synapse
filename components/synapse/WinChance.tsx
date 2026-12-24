@@ -1,6 +1,6 @@
 import type { Side } from "@/lib/draft/types";
 import { forSide, type WinRateProjection } from "@/lib/engine/winrate";
-import { cn } from "@/lib/kl/cn";
+import { cn } from "@arvindvivek/kl-web/cn";
 import { points, SIDE_STYLES } from "./labels";
 
 const ROWS = [

@@ -29,6 +29,6 @@ the original Synapse tables. League of Legends and its champions are trademarks 
 
 ## Code and fonts
 
-- KL Web kit (Kitchen Labs): `components/kl`, `lib/kl`, `styles/kl-tokens.css`.
+- KL Web kit (Kitchen Labs): `@arvindvivek/kl-web`.
 - Fredoka and Nunito, via Google Fonts (SIL Open Font License).
 - Icons: lucide-react (ISC license).

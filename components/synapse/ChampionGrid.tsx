@@ -2,11 +2,11 @@
 
 import { memo, useMemo, useState } from "react";
 import { Search, X } from "lucide-react";
-import { Chip, Icon } from "@/components/kl";
+import { Chip, Icon } from "@arvindvivek/kl-web/look";
 import type { Draft, Role } from "@/lib/draft/types";
 import { ROLES } from "@/lib/draft/types";
 import { CHAMPIONS, playsRole } from "@/lib/engine/champions";
-import { cn } from "@/lib/kl/cn";
+import { cn } from "@arvindvivek/kl-web/cn";
 import { ChampionIcon } from "./ChampionIcon";
 import { ROLE_NAMES } from "./labels";
 

@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "../styles/kl-tokens.css";
+@import "@arvindvivek/kl-web/look.css";
 @import "../styles/theme.css";
 
 /* Synapse's own colour roles on top of the kit: the two draft sides (theme.css holds values). */
