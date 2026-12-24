@@ -38,4 +38,4 @@ No. Synapse was created under Riot Games' "Legal Jibber Jabber" policy using ass
 Games. Riot Games does not endorse or sponsor this project.
 
 ## Privacy
-See the [privacy policy](https://kitchenlabs-one.vercel.app/apps/synapse/privacy).
+See the [privacy policy](/privacy).
