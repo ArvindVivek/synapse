@@ -13,6 +13,10 @@ describe("the privacy and support pages", () => {
     for (const doc of ["privacy", "support"] as const) expect(legalHtml(doc)).not.toContain("/apps/");
   });
 
+  it("use US spelling", () => {
+    for (const doc of ["privacy", "support"] as const) expect(legalHtml(doc)).not.toMatch(/colour|favourite|practis|recognis|analys(e|ed|ing)\b|labell/i);
+  });
+
   it("escape HTML and only link to https or this site", () => {
     expect(renderMarkdown("<b>x</b> [a](javascript:alert) [b](/privacy)")).toBe('<p>&lt;b&gt;x&lt;/b&gt; [a](javascript:alert) <a href="/privacy">b</a></p>');
     expect(renderMarkdown("Two:\n- one\n  more\n- two\n\nEnd")).toBe("<p>Two:</p>\n<ul><li>one more</li><li>two</li></ul>\n<p>End</p>");

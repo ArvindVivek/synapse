@@ -2,7 +2,7 @@
 
 _Last updated: 2 October 2026_
 
-Synapse is made by Kitchen Labs. It's a free website for practising League of Legends drafts. This
+Synapse is made by Kitchen Labs. It's a free website for practicing League of Legends drafts. This
 page says, in plain English, what happens to your information.
 
 ## The short version

@@ -11,7 +11,7 @@ gets the last pick. Tap a champion (or a suggestion), then tap **Ban** or **Lock
 
 **Who am I drafting against?**
 A practice opponent that plays by itself. If you chose a sample team to scout, it plays like them:
-its players reach for their favourite champions. With **No scouting**, it plays the strongest picks.
+its players reach for their favorite champions. With **No scouting**, it plays the strongest picks.
 
 **Are the teams and stats real?**
 No. Synapse's original pro match database is gone, so the teams and players are made up and champion
