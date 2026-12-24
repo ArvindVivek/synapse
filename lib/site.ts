@@ -11,7 +11,7 @@ export const site = {
   description: "Practice League of Legends pro drafts against a sparring opponent, with pick advice that explains itself and a coach's report at the end.",
   /** Production URL, no trailing slash. Makes share-image URLs absolute. */
   url: "https://synapse-henna-eight.vercel.app",
-  /** Brand key: privacy and support links live at kitchenlabs-one.vercel.app/apps/<slug>/. */
+  /** Brand key in kitchenlabs-kit. */
   slug: "synapse",
   /** false for private, single-owner tools: robots.ts then disallows everything. */
   isPublic: true,

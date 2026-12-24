@@ -8,7 +8,8 @@ test("home explains the app and links to a new draft", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Practice pro drafts");
   await expect(page.getByTestId("riot-notice")).toContainText("Legal Jibber Jabber");
   await expect(page.getByText(/© \d{4} Kitchen Labs/)).toBeVisible();
-  await expect(page.getByRole("link", { name: "Privacy" })).toHaveAttribute("href", /\/apps\/synapse\/privacy$/);
+  await expect(page.getByRole("link", { name: "Privacy" })).toHaveAttribute("href", "/privacy");
+  await expect(page.getByRole("link", { name: "Support" })).toHaveAttribute("href", "/support");
   await page.getByTestId("cta-start").click();
   await expect(page).toHaveURL(/\/draft\/new$/);
   await expect(page.getByTestId("side-blue")).toBeVisible();
@@ -82,5 +83,19 @@ for (const [width, height] of [
     await expect(page.getByTestId("team-none").locator("input")).toBeChecked();
     await start.click();
     await expect(page.getByTestId("draft-screen")).toBeVisible();
+  });
+}
+
+for (const [path, title] of [
+  ["/privacy", "Synapse Privacy Policy"],
+  ["/support", "Synapse Support"],
+]) {
+  test(`${path} opens on its own, with no sign-in`, async ({ page }) => {
+    const c = watchConsole(page);
+    expect((await page.goto(path))?.status()).toBe(200);
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(title);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+    await page.waitForLoadState("networkidle");
+    c.expectClean();
   });
 }

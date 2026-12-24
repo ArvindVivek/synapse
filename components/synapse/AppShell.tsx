@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { COPYRIGHT, ThemeToggle, privacyUrl, supportUrl } from "@/components/kl";
+import { COPYRIGHT, ThemeToggle } from "@/components/kl";
 import { cn } from "@/lib/kl/cn";
 import { RIOT_NOTICE, site } from "@/lib/site";
 
@@ -54,12 +54,12 @@ export function AppShell({
           <div className="flex flex-col items-center gap-1 sm:flex-row sm:justify-between">
             <p>{COPYRIGHT}</p>
             <nav aria-label="About this app" className="flex items-center">
-              <a href={privacyUrl(site.slug)} className="inline-flex min-h-11 items-center px-3 font-bold text-ink-2 underline-offset-4 hover:text-ink hover:underline">
+              <Link href="/privacy" className="inline-flex min-h-11 items-center px-3 font-bold text-ink-2 underline-offset-4 hover:text-ink hover:underline">
                 Privacy
-              </a>
-              <a href={supportUrl(site.slug)} className="inline-flex min-h-11 items-center px-3 font-bold text-ink-2 underline-offset-4 hover:text-ink hover:underline">
+              </Link>
+              <Link href="/support" className="inline-flex min-h-11 items-center px-3 font-bold text-ink-2 underline-offset-4 hover:text-ink hover:underline">
                 Support
-              </a>
+              </Link>
             </nav>
           </div>
           <p className="mx-auto mt-3 max-w-3xl text-center text-[13px] leading-snug sm:text-left" data-testid="riot-notice">

@@ -35,7 +35,7 @@ Playwright. Live: https://synapse-henna-eight.vercel.app (Vercel project `synaps
 | `lib/api/draft-input.ts` | routes are stateless: callers send the draft; it's replayed through the rules |
 | `components/synapse/*` | the UI; `DraftScreen` wires it. Advice and win chance are computed in the browser (instant); the report goes to the API |
 | `scripts/build-fixtures.mjs` | regenerates `teams.json` (fictional teams, seeded) |
-| `docs/` | `PRIVACY.md`, `SUPPORT.md` (studio-site format), `CREDITS.md`, `marketing/` |
+| `docs/` | `PRIVACY.md`, `SUPPORT.md` (shown at `/privacy` and `/support`), `CREDITS.md`, `marketing/` |
 
 API (all JSON, stateless): `POST /api/draft`, `GET /api/draft/:id`, `POST /api/draft/:id/action`,
 `GET|POST /api/draft/:id/recommendations`, `GET /api/draft/:id/winrate`,
@@ -93,11 +93,6 @@ These two are the only Vercel variables. The five dead since the Supabase instan
 - `lib/kl/ai.ts`: map `insufficient_quota` to its own code (already queued for 1.0.2); Synapse detects
   it from the error detail for now.
 
-## Owner-only actions
-
-- Publish `docs/PRIVACY.md` and `docs/SUPPORT.md` on the studio site at
-  `/apps/synapse/privacy` and `/apps/synapse/support` (the footer links point there).
-
 ## Owner sweep (2026-10-02)
 - KL Web 1.0.3 (now 1.1.6). The studio credit is "© 2026 Kitchen Labs" (`COPYRIGHT`), never "Made by"; e2e
   matches `/© \d{4} Kitchen Labs/` so the year can roll over. No email address anywhere in the app
@@ -109,3 +104,8 @@ These two are the only Vercel variables. The five dead since the Supabase instan
   min-width is its content, and so is an implicit grid column, so the team cards' one-line
   (`truncate`) player lists set the width. Fieldsets are `min-w-0`, the team grid is
   `grid-cols-[minmax(0,1fr)]`; the same e2e checks scrollWidth.
+
+## Privacy and support pages (2026-12-23)
+- This site has its own `/privacy` and `/support`: `docs/PRIVACY.md` and `docs/SUPPORT.md`, rendered at build time by
+  `lib/legal.ts`. Edit those files and deploy. The Kitchen Labs studio site no longer lists this project or hosts
+  its legal pages (owner), so never use the kit's `privacyUrl`/`supportUrl` here.
